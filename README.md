@@ -35,7 +35,6 @@ O código destes projetos é privado (são de clientes ou produtos comerciais). 
 | **Convites com QR Code** | Convites digitais para formaturas: link pessoal por formando, portaria que valida o QR na hora e cobrança por Pix. Em uso pela Decorfestas. | Next.js · TypeScript · Supabase |
 | **Credenciamento do Dia dos Professores** | Convite, confirmação de presença e entrada por QR Code para mais de 1.400 professores da rede municipal, com cupom impresso e sorteio ao vivo no telão. | Next.js · Supabase · Vercel |
 | **Agente de atendimento no WhatsApp** | Agente de IA da Minas Auto Peças: identifica a moto e a peça, consulta um catálogo de mais de 8.800 itens e passa o cliente ao balcão. | TypeScript · Claude API · PostgreSQL |
-| **MinasCaixa** | Livro-caixa desktop com fechamento em conferência tripla e painel do administrador em tempo real. | Electron · React · Supabase |
 
 ## Código aberto
 
